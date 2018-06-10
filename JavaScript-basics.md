@@ -10,11 +10,20 @@ Only briefly writing down a few advantages and features:
 4. Optional static type checking available with [TypeScript](http://www.typescriptlang.org/) (strongly recommended) or [Flow](https://flow.org/)
 5. [Flexible language paradigm (e.g. function as first class object, prototype based inheritance)](https://en.wikipedia.org/wiki/JavaScript)
 
-### Basic syntax (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
-Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better for that case
+### Basics (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
+Note: Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better for that case
 
 1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
-2. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) but is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned to values of any types
+2. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) but is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
 3. Functions are also objects and can be defined (nearly) anywhere - which means more usefully, functions can be nested (to any levels) to share context
+4. Automated Testing frameworks available - covered [here]()
 4. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
 5. If time allows, these slightly more advanced concept will also be covered, e.g. ES6 (and ES6+) new features, prototype, event-based programming, worker model 
+
+### Automated Testing (JS related)
+Note: Does not cover [basic concepts and advantages of automated testing](http://lmgtfy.com/?q=automated+testing), here only some simple concepts related to JS and the frameworks I had used (opinionated) are covered.
+
+1. Frameworks
+    1. Test framework - [mocha](https://mochajs.org/)
+    2. Assertion framework - [chai](http://www.chaijs.com/)
+    3. Mocking framework - [sinon](http://sinonjs.org/)
