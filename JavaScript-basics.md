@@ -16,7 +16,7 @@ Note: Not going through low level details here - [MDN web docs](https://develope
 1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
 2. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) but is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
 3. Functions are also objects and can be defined (nearly) anywhere - which means more usefully, functions can be nested (to any levels) to share context
-4. Automated Testing frameworks available - covered [here]()
+4. Automated Testing frameworks available - covered [here](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics#automated-testing-js-related)
 4. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
 5. If time allows, these slightly more advanced concept will also be covered, e.g. ES6 (and ES6+) new features, prototype, event-based programming, worker model 
 
@@ -24,6 +24,9 @@ Note: Not going through low level details here - [MDN web docs](https://develope
 Note: Does not cover [basic concepts and advantages of automated testing](http://lmgtfy.com/?q=automated+testing), here only some simple concepts related to JS and the frameworks I had used (opinionated) are covered.
 
 1. Frameworks
-    1. Test framework - [mocha](https://mochajs.org/)
+    1. Test framework / runner - [mocha](https://mochajs.org/)
     2. Assertion framework - [chai](http://www.chaijs.com/)
     3. Mocking framework - [sinon](http://sinonjs.org/)
+2. Alternative frameworks - [Jest](https://facebook.github.io/jest/)
+    1. Pros: Isolated environment for each test, snapshot testing
+    2. Cons: slower start up time to run test for me for small number of tests, [withArgs in mocking not available](https://stackoverflow.com/a/41697965)
