@@ -1,4 +1,4 @@
-## JavaScript
+## JavaScript (JS)
 
 ### Advantages but NO history
 Not going to talk about history and facts that would only make everyone falls asleep. :)
@@ -13,4 +13,7 @@ Only briefly writing down a few advantages and features:
 ### Basic syntax (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
 Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better here
 
-1. Very similar to 
+1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
+2.
+3. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "this"), binding/scope (aka var vs let), 
+4. If time allows, these slightly more advanced concept will also be covered, e.g. prototype, event-based programming, worker model 
