@@ -15,13 +15,16 @@ Note: Not going through low level details here - [MDN web docs](https://develope
 
 1. Similar to other programming language
     1. e.g. syntax, the concept of statement, assignment, arithmetic operations, conditional, loops. 
-    2. [Examples available here in this repository](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/basics/one)
+    2. [Example available here in this repository](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/basics/one)
+        1. The js file can be run by running the command ```node <filename>.js``` in shell.                  
+        2. Alternatively, a JS REPL is available in the console of the developer tools in any modern browsers.
 2. Types
     1. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) 
     2. But is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
 3. Functions 
     1. Functions are also objects 
     2. Functions can be defined (nearly) anywhere - which means, more usefully, functions can be nested (to any levels) to share context
+    3. [Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/basics/three)
 4. Automated Testing frameworks available - covered [here](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics#automated-testing-js-related)
 4. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
 5. If time allows, these slightly more advanced concept will also be covered, e.g. ES6 (and ES6+) new features, prototype, event-based programming, worker model 
