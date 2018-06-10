@@ -15,5 +15,5 @@ Not going through low level details here - [MDN web docs](https://developer.mozi
 
 1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
 2.
-3. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "this"), binding/scope (aka var vs let), 
+3. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
 4. If time allows, these slightly more advanced concept will also be covered, e.g. prototype, event-based programming, worker model 
