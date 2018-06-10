@@ -11,7 +11,7 @@ Only briefly writing down a few advantages and features:
 5. [Flexible language paradigm (e.g. function as first class object, prototype based inheritance)](https://en.wikipedia.org/wiki/JavaScript)
 
 ### Basic syntax (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
-Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better here
+Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better for that case
 
 1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
 2. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) but is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned to values of any types
