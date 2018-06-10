@@ -1,6 +1,6 @@
 ## JavaScript (JS)
 
-### Advantages but NO history
+### Advantages (history omitted)
 Not going to talk about history and facts that would only make everyone falls asleep. :)
 
 Only briefly writing down a few advantages and features:
