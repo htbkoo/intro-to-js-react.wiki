@@ -8,14 +8,20 @@ Only briefly writing down a few advantages and features:
 2. Thanks to [Node.js](https://en.wikipedia.org/wiki/Node.js) and the [V8 engine](https://en.wikipedia.org/wiki/Chrome_V8), JavaScript also became a popular language as a server side programming language
 3. Huge number for libraries and frameworks available through [npm](https://www.npmjs.com/)
 4. Optional static type checking available with [TypeScript](http://www.typescriptlang.org/) (strongly recommended) or [Flow](https://flow.org/)
-5. [Flexible language paradigm (e.g. function as first class object, prototype based inheritance)](https://en.wikipedia.org/wiki/JavaScript)
+5. [Flexible language paradigm](https://en.wikipedia.org/wiki/JavaScript) (e.g. function as first class object, prototype based inheritance)
 
 ### Basics (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
 Note: Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better for that case
 
-1. Very similar to other programming language, e.g. the concept of statement, assignment, arithmetic operations, conditional, loops. [Examples available here in this repository]()
-2. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) but is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
-3. Functions are also objects and can be defined (nearly) anywhere - which means more usefully, functions can be nested (to any levels) to share context
+1. Similar to other programming language
+    1. e.g. syntax, the concept of statement, assignment, arithmetic operations, conditional, loops. 
+    2. [Examples available here in this repository]()
+2. Types
+    1. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) 
+    2. But is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
+3. Functions 
+    1. Functions are also objects 
+    2. Functions can be defined (nearly) anywhere - which means, more usefully, functions can be nested (to any levels) to share context
 4. Automated Testing frameworks available - covered [here](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics#automated-testing-js-related)
 4. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
 5. If time allows, these slightly more advanced concept will also be covered, e.g. ES6 (and ES6+) new features, prototype, event-based programming, worker model 
@@ -27,6 +33,12 @@ Note: Does not cover [basic concepts and advantages of automated testing](http:/
     1. Test framework / runner - [mocha](https://mochajs.org/)
     2. Assertion framework - [chai](http://www.chaijs.com/)
     3. Mocking framework - [sinon](http://sinonjs.org/)
-2. Alternative frameworks - [Jest](https://facebook.github.io/jest/)
-    1. Pros: Isolated environment for each test, snapshot testing
-    2. Cons: slower start up time to run test for me for small number of tests, [withArgs in mocking not available](https://stackoverflow.com/a/41697965)
+2.
+3. Examples
+4. Alternative framework - [Jest](https://facebook.github.io/jest/)
+    1. Pros
+        1. Isolated environment for each test
+        2. Snapshot testing
+    2. Cons
+        1. Slower start up time to run test for me for small number of tests
+        2. [withArgs in mocking not available](https://stackoverflow.com/a/41697965)
