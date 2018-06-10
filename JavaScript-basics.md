@@ -15,7 +15,7 @@ Note: Not going through low level details here - [MDN web docs](https://develope
 
 1. Similar to other programming language
     1. e.g. syntax, the concept of statement, assignment, arithmetic operations, conditional, loops. 
-    2. [Examples available here in this repository]()
+    2. [Examples available here in this repository](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/basics/one)
 2. Types
     1. Does have [types (primitives and objects)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types) 
     2. But is [dynamically typed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_type_conversion) which means variables can be assigned with values of any types
