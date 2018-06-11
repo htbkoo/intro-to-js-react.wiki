@@ -1,1 +1,3 @@
-some
+To be added......
+
+Currently let's look at [React's official tutorial](https://reactjs.org/tutorial/tutorial.html) instead
