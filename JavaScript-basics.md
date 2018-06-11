@@ -1,6 +1,4 @@
-## JavaScript (JS)
-
-### Advantages (history omitted)
+## Advantages (history omitted) of JavaScript (JS)
 Not going to talk about history and facts that would only make everyone falls asleep. :)
 
 Only briefly writing down a few advantages and features:
@@ -10,7 +8,7 @@ Only briefly writing down a few advantages and features:
 4. Optional static type checking available with [TypeScript](http://www.typescriptlang.org/) (strongly recommended) or [Flow](https://flow.org/)
 5. [Flexible language paradigm](https://en.wikipedia.org/wiki/JavaScript) (e.g. function as first class object, prototype based inheritance)
 
-### Basics (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
+## Basics (assumed you have some experience in programming - e.g. OOP languages such as Java, C#)
 Note: Not going through low level details here - [MDN web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript), [Stack Overflow](https://stackoverflow.com/) and [Google](http://lmgtfy.com/?q=Google) can probably help you better for that case
 
 1. Similar to other programming language
@@ -38,18 +36,18 @@ Note: Not going through low level details here - [MDN web docs](https://develope
     4. event-based programming
     5. worker model 
 
-### Automated Testing (JS related)
+## Automated Testing (JS related)
 Note: Does not cover [basic concepts and advantages of automated testing](http://lmgtfy.com/?q=automated+testing), here only some simple concepts related to JS and the frameworks I had used (opinionated) are covered.
 
-#### [Usages, Details and Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/testing)
+### [Usages, Details and Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/testing)
 The above link points to a README page with more details and there are examples in the same folder
 
-##### Frameworks used
+#### Frameworks used
 1. Test framework / runner - [mocha](https://mochajs.org/)
 2. Assertion framework - [chai](http://www.chaijs.com/)
 3. Mocking framework - [sinon](http://sinonjs.org/)   
 
-##### Alternative framework - [Jest](https://facebook.github.io/jest/)
+#### Alternative framework - [Jest](https://facebook.github.io/jest/)
 1. Pros
     1. Isolated environment for each test
     2. Snapshot testing
