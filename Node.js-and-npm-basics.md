@@ -96,6 +96,6 @@ And the dependencies and some useful metadata are listed in a file called called
 * good to know the other form which uses ```^``` and ```~```
     * ```^``` : include everything greater than a particular version in the same major range
     * ```~``` : include everything greater than a particular version in the same minor range
-* [more details in this excellent calculator available](https://semver.npmjs.com/)
+* more details explained perfectly in this [version calculator](https://semver.npmjs.com/)
 
 # [Next](https://github.com/htbkoo/intro-to-js-react/wiki/React-basics)
