@@ -26,8 +26,17 @@ Note: Not going through low level details here - [MDN web docs](https://develope
     2. Functions can be defined (nearly) anywhere - which means, more usefully, functions can be nested (to any levels) to share context
     3. [Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/basics/three)
 4. Automated Testing frameworks available - covered [here](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics#automated-testing-js-related)
-4. Some concepts unique to JS would be covered separately, e.g. Equality comparisons and sameness (aka ```==``` vs ```===```) , function/closure, context (aka "```this```"), binding/scope (aka ```var``` vs ```let```), 
-5. If time allows, these slightly more advanced concept will also be covered, e.g. ES6 (and ES6+) new features, asynchronous/Promise/await, prototype, event-based programming, worker model 
+4. Some concepts unique to JS would be covered separately, e.g. 
+    1. Equality comparisons and sameness (aka ```==``` vs ```===```)
+    2. function/closure in more details
+    3. context (aka "```this```")
+    4. binding/scope (aka ```var``` vs ```let```) 
+5. If time allows, these slightly more advanced concept will also be covered, e.g. 
+    1. ES6 (and ES6+) new features
+    2. asynchronous/Promise/await
+    3. prototype
+    4. event-based programming
+    5. worker model 
 
 ### Automated Testing (JS related)
 Note: Does not cover [basic concepts and advantages of automated testing](http://lmgtfy.com/?q=automated+testing), here only some simple concepts related to JS and the frameworks I had used (opinionated) are covered.
