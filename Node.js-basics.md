@@ -24,7 +24,7 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
     * so NO checking of existence before runtime
 * Based on the [CommonJS spec](https://en.wikipedia.org/wiki/CommonJS)
 
-### [ES6 module system](https://nodejs.org/docs/latest-v8.x/api/modules.html), aka ```import``` / ```export```
+### [ES6 module system](https://nodejs.org/dist/latest-v8.x/docs/api/esm.html), aka ```import``` / ```export```
 * Still experimental API
 * Similar to the existing module system, can import other modules
 * Existence checking happens **during compilation (more accurately, transpilation) time**
