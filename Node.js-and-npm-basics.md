@@ -10,7 +10,7 @@
 
 #### TL;DR
 
-In short **Node.js** is the *runtime environment for server side JS* (and provides quite [a few handy APIs](https://nodejs.org/dist/latest-v8.x/docs/api/) to talk to the OS.)
+In short **Node.js** is the *runtime environment for server side JS* (and provides quite [a few handy APIs](https://nodejs.org/dist/latest-v8.x/docs/api/) to talk to the OS).
 
 (In layman's term, consider **Node.js** ~= JDK + JRE for JS)
 
@@ -44,7 +44,7 @@ Note: Though most of the time we do not have to touch these low level API since 
 
 #### TL;DR
 
-In short **npm** is the *package manager* for server-side JS to manage dependencies of the JS project.
+In short **npm** is the *package manager* for server-side JS (to manage dependencies of the JS project).
 
 (In layman's term, consider **npm** ~= maven/gradle with a easy-to-use CLI to install/upgrade/uninstall the dependencies for JS.
 
