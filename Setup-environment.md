@@ -16,6 +16,7 @@
 ### From existing Project
 
 1. Clone this project, either clone from [GitHub](https://github.com/htbkoo/intro-to-js-react) or via ```git clone https://github.com/htbkoo/intro-to-js-react.git``` 
+2. A ```package.json``` file could be found on the root of the project directory which indicates that this is a JS project
 
 ### (Alternative) Create from scratch
 
