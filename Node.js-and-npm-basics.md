@@ -54,17 +54,26 @@ And the dependencies and some useful metadata are listed in a file called called
 
 #### Most Useful commands
 
-##### npm i -S ```<package_name>```
+##### npm i
+
+##### npm i -P ```<package_name>```
+###### npm i -S ```<package_name>```
 
 ##### npm i -D ```<package_name>```
-
-##### npm i ```<package_name>```
-
-##### npm i
 
 ##### npm i -g ```<package_name>```
 
 ##### npm uninstall
+
+* ```npm``` : the binary for npm 
+* ```i``` : short form of ```install``` - running without any flag will trigger installation of dependencies into **node_modules/** folder according to ```package.json```
+* ```-S``` : short form of the flag ```--save``` - install the specific npm package and add it to *dependency*
+    * As of 11-Jun-2018, apparently ```-S``` is [replaced by ```-P```](https://docs.npmjs.com/cli/install) which is the short form of ```--save-prod```
+    * Nowadays I use [yarn](https://yarnpkg.com/lang/en/) instead so I am not aware of the above update :)  
+* ```-D``` : short form of the flag ```--save-dev``` - install the specific npm package and add it to *devDependency*
+* ```-g``` : short form of the flag ```--global``` - install the specific npm package **globally**; usually this is used for **cli** of libraries
+* ```uninstall``` : uninstall the specific npm package; can apply flags (```-P```, ```-D```, ```-g```) in the same way for install  
+* ```<package_name>```: the npm package to install/uninstall ; delimit multiple ```<package_name>``` by "whitespace" to install/uninstall multiple packages 
 
 #### [```package.json```](https://docs.npmjs.com/getting-started/using-a-package.json#working-with-packagejson)
 * manages, e.g. dependencies and scripts, for a project
