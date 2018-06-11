@@ -32,14 +32,15 @@ Note: Not going through low level details here - [MDN web docs](https://develope
 ### Automated Testing (JS related)
 Note: Does not cover [basic concepts and advantages of automated testing](http://lmgtfy.com/?q=automated+testing), here only some simple concepts related to JS and the frameworks I had used (opinionated) are covered.
 
-#### Frameworks used
+#### [Usages, Details and Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/testing)
+The above link points to a README page with more details and there are examples in the same folder
+
+##### Frameworks used
 1. Test framework / runner - [mocha](https://mochajs.org/)
 2. Assertion framework - [chai](http://www.chaijs.com/)
 3. Mocking framework - [sinon](http://sinonjs.org/)   
 
-[Usages and Examples](https://github.com/htbkoo/intro-to-js-react/tree/master/src/jsBasics/testing)
-
-#### Alternative framework - [Jest](https://facebook.github.io/jest/)
+##### Alternative framework - [Jest](https://facebook.github.io/jest/)
 1. Pros
     1. Isolated environment for each test
     2. Snapshot testing
