@@ -27,4 +27,4 @@
 2. Fill in the question asked accordingly
 3. A ```package.json``` file would be created
 
-# [Next](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics) 
+# [Next](https://github.com/htbkoo/intro-to-js-react/wiki/Node.js-basics) 
