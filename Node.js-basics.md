@@ -14,6 +14,10 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
 
 ## Concepts / Knowledge
 
+### [Usage](https://nodejs.org/docs/latest-v8.x/api/synopsis.html) / Executing JS files
+* In shell, run ```node <filename>.js```
+    * As an exercise, try to download this [js file](https://github.com/htbkoo/intro-to-js-react/blob/master/src/nodeBasics/usage/helloworld.js) and run it with node 
+
 ### [module system](https://nodejs.org/docs/latest-v8.x/api/modules.html), aka ```require``` / ```module.exports```
 * Allow splitting of JS src files into different modules (files)
 * Can require
@@ -29,9 +33,6 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
 * Similar to the existing module system, can import other modules
 * Existence checking happens **during compilation (more accurately, transpilation) time**
     * so it would fail to compile/transpile if the modules to import cannot be reached
-
-### [Usage](https://nodejs.org/docs/latest-v8.x/api/synopsis.html) / Executing JS files
-* In shell, run ```node <filename>.js```
 
 ## Others
 
