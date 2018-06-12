@@ -22,7 +22,7 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
 * Allow splitting of JS src files into different modules (files)
 * Can require
     * your own src files (using relative path)
-    * dependencies (after ```npm install```)
+    * dependencies (after [```npm install```](https://github.com/htbkoo/intro-to-js-react/wiki/npm-basics#npm-i))
     * core modules that come with Node.js
 * Only happens **during runtime**
     * so NO checking of existence before runtime
