@@ -42,6 +42,7 @@ And the dependencies and some useful metadata are listed in a file called called
 * ```<package_name>```: the npm package to install/uninstall ; delimit multiple ```<package_name>``` by "whitespace" to install/uninstall multiple packages 
 
 ### [```package.json```](https://docs.npmjs.com/getting-started/using-a-package.json#working-with-packagejson)
+* [**example**](https://github.com/htbkoo/intro-to-js-react/blob/master/package.json)
 * manages, e.g. dependencies and scripts, for a project
 * lists the packages that your project depends on
 * allows you to specify the versions of a package that your project can use using semantic versioning rules
@@ -54,7 +55,6 @@ And the dependencies and some useful metadata are listed in a file called called
     * "version"
         * in the form of x.x.x
         * follows semver spec
-* [example](https://github.com/htbkoo/intro-to-js-react/blob/master/package.json)
 
 ### [Versions](https://docs.npmjs.com/getting-started/semantic-versioning)
 * support the form of x.x.x (more intuitive and thus preferable personally), e.g.
