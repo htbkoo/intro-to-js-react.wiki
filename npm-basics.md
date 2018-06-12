@@ -54,6 +54,7 @@ And the dependencies and some useful metadata are listed in a file called called
     * "version"
         * in the form of x.x.x
         * follows semver spec
+* [example](https://github.com/htbkoo/intro-to-js-react/blob/master/package.json)
 
 ### [Versions](https://docs.npmjs.com/getting-started/semantic-versioning)
 * support the form of x.x.x (more intuitive and thus preferable personally), e.g.
