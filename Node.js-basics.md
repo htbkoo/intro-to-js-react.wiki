@@ -45,7 +45,7 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
     * [Import and Export](http://es6-features.org/#ValueExportImport)
     * [Promise](http://es6-features.org/#PromiseUsage)
 * Getting [more native support](https://caniuse.com/#search=arrow%20functions) in latest browsers
-    * However, [Transpiling](https://github.com/htbkoo/intro-to-js-react/wiki/Node.js-basics#Transpiling) is necessary in order to support legacy browsers (e.g. IE11) or to use latest features
+    * However, [Transpiling](https://github.com/htbkoo/intro-to-js-react/wiki/Node.js-basics#transpiling) is necessary in order to support legacy browsers (e.g. IE11) or to use latest features
 
 #### [Transpiling](https://en.wiktionary.org/wiki/transpile)
 * In short, "transpiling" means translating from one high-level languages to another high-level languages 
