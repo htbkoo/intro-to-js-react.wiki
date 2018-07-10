@@ -55,4 +55,8 @@ The above link points to a README page with more details and there are examples 
     1. Slower start up time to run test for me for small number of tests
     2. [withArgs in mocking not available](https://stackoverflow.com/a/41697965)
     
+## [Exercises](https://github.com/htbkoo/intro-to-js-react/tree/master/src/exercises)
+Let's do some simple exercises by fixing the tests under the folder at the above link! 
+ 
+    
 # [Next](https://github.com/htbkoo/intro-to-js-react/wiki/React-basics) 
