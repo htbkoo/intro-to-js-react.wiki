@@ -65,7 +65,7 @@ And the dependencies and some useful metadata are listed in a file called called
     * ```~``` : include everything greater than a particular version in the same minor range
 * more details explained perfectly in this [version calculator](https://semver.npmjs.com/)
 
-### [Exercises](https://github.com/htbkoo/intro-to-js-react/tree/master/src/npmBasics/exercise)
+### [Exercises](https://github.com/htbkoo/intro-to-js-react/tree/master/src/npmBasics/exercise#npm-exercises)
 Let's do some simple exercises in the README page at the above link!
 
 # [Next](https://github.com/htbkoo/intro-to-js-react/wiki/JavaScript-basics)
