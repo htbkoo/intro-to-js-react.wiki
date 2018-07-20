@@ -18,6 +18,11 @@ In short **Node.js** is the *runtime environment for server side JS* (and provid
 * In shell, run ```node <filename>.js```
     * As an exercise, try to download this [js file](https://github.com/htbkoo/intro-to-js-react/blob/master/src/nodeBasics/usage/helloworld.js) and run it with node 
 
+#### REPL
+Alternatively, JavaScript could be run in the following virtual environments as well:
+* run ```node``` in the command prompt
+* run 'Developers Tool' in the browsers
+
 ### [module system](https://nodejs.org/docs/latest-v8.x/api/modules.html), aka ```require``` / ```module.exports```
 * Allow splitting of JS src files into different modules (files)
 * Can require
